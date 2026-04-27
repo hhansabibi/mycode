@@ -1,0 +1,55 @@
+body{
+    text-align: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlppif18ve2yFv0hKwz70nUKsosdtLjojlsg&s);
+}
+.nav{
+    background-color: lightblue;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+
+}
+#id1{
+    color: white;
+padding: 50px;
+}
+#id2{
+    color: white;
+    padding: 50px;
+}
+#id3{
+    color: white;
+    padding: 50px;
+}
+#id4{
+    color: white;
+    padding: 50px;
+}
+.nav a:hover{
+    color: darkgoldenrod;
+}
+button{
+    background-color: burlywood;
+    border-radius: 6px;
+}
+#menu{
+    background-color: none;
+}
+input{
+    border-radius: 6px;
+}
+footer{
+    background-color: lightblue;
+    text-align: center;
+    margin-top: 170px;
+}
+.bo{
+    border-radius:5px;
+    height: 250px;
+    width: 250px;
+    background-color: darkkhaki;
+    display: inline-block;
+    margin-right: 20px;
+    margin-top: 100px;
+}
